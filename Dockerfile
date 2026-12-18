@@ -1,6 +1,6 @@
 
 # Make kubectl & oc scripts available for copy
-FROM registry.redhat.io/openshift4/ose-cli-rhel9:v4.20@sha256:7434fde9f36d6e638a77977ff1bc2c77d61508227744319497c007649f12fd00 AS ose-cli
+FROM registry.redhat.io/openshift4/ose-cli-rhel9:v4.22.0@sha256:5a237947139fa91d0bf0dc4367e497c70c90f8163e214ba48cd719cb2f93e53b AS ose-cli
 
 # Build the manager binary
 FROM brew.registry.redhat.io/rh-osbs/openshift-golang-builder:rhel_9_golang_1.24@sha256:3b2a8007ea0d48ce5a15127479cabfa226e55635b92f9012b5752f92c5293e61 AS builder
